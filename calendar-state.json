@@ -33473,11 +33473,6 @@
           "start": "2027-01-15T01:00:00+01:00",
           "calendar": "Společný kalendář"
         },
-        "hqq61v8evsqiphfab4h3dm81rb_20261126T143000Z": {
-          "summary": "Plavání",
-          "start": "2026-11-26T15:30:00+01:00",
-          "calendar": "Společný kalendář"
-        },
         "hqq61v8evsqiphfab4h3dm81rb_20261203T143000Z": {
           "summary": "Plavání",
           "start": "2026-12-03T15:30:00+01:00",
@@ -41345,5 +41340,5 @@
       "eventCache": {}
     }
   },
-  "lastAgendaDate": "2026-12-03"
+  "lastAgendaDate": "2026-12-04"
 }
