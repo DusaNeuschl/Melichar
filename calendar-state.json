@@ -991,7 +991,7 @@
       }
     },
     "t1pfoa71hiqj9641omh8eolubc@group.calendar.google.com": {
-      "syncToken": "CP_dgPWVqZgDEP_dgPWVqZgDGAUgkOKp0QMokOKp0QM=",
+      "syncToken": "CK-WodWIvZgDEK-WodWIvZgDGAUgkOKp0QMokOKp0QM=",
       "eventCache": {
         "c4q34d9p6csj2b9g6cs3eb9kcorj2b9p6di62b9n70q38ohh70oj4c1h70_20270609": {
           "summary": "Prababka narodeniny",
@@ -41330,5 +41330,5 @@
       "eventCache": {}
     }
   },
-  "lastAgendaDate": "2026-12-05"
+  "lastAgendaDate": "2026-12-06"
 }
