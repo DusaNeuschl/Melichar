@@ -496,7 +496,7 @@
       }
     },
     "sk.czech#holiday@group.v.calendar.google.com": {
-      "syncToken": "CN_ozt7MyZYDEN_ozt7MyZYDGAEg5f_l7wMo5f_l7wM=",
+      "syncToken": "CN_ozt7MyZYDEN_ozt7MyZYDGAEg0-Tp7wMo0-Tp7wM=",
       "eventCache": {
         "20270326_mqvdlrres8c3co6vgvksce8kqs": {
           "summary": "Good Friday",
@@ -22633,11 +22633,6 @@
           "start": "2040-08-27T16:00:00+02:00",
           "calendar": "Společný kalendář"
         },
-        "c9gj4db16orjib9k69i3eb9kcdi3eb9o74r34bb1c8sjge34c8r3gdhkco_20261204T133000Z": {
-          "summary": "Aerobik Fili",
-          "start": "2026-12-04T14:30:00+01:00",
-          "calendar": "Společný kalendář"
-        },
         "c9gj4db16orjib9k69i3eb9kcdi3eb9o74r34bb1c8sjge34c8r3gdhkco_20261211T133000Z": {
           "summary": "Aerobik Fili",
           "start": "2026-12-11T14:30:00+01:00",
@@ -29786,11 +29781,6 @@
         "ckrjgc9lc4sj6bb469h36b9kcgp66b9ocorjcbb671ijad9kcksj2pb26c": {
           "summary": "Alhambra stk do mesiaca",
           "start": "2027-03-22T07:30:00+01:00",
-          "calendar": "Společný kalendář"
-        },
-        "eadr9fftp5rvv9l2pficqm8uos_20261204T120000Z": {
-          "summary": "František hudebka",
-          "start": "2026-12-04T13:00:00+01:00",
           "calendar": "Společný kalendář"
         },
         "eadr9fftp5rvv9l2pficqm8uos_20261211T120000Z": {
