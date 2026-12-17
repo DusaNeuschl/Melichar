@@ -496,7 +496,7 @@
       }
     },
     "sk.czech#holiday@group.v.calendar.google.com": {
-      "syncToken": "CN_ozt7MyZYDEN_ozt7MyZYDGAEgu9fQ8QMou9fQ8QM=",
+      "syncToken": "CN_ozt7MyZYDEN_ozt7MyZYDGAEgld_w8QMold_w8QM=",
       "eventCache": {
         "20270326_mqvdlrres8c3co6vgvksce8kqs": {
           "summary": "Good Friday",
@@ -33376,11 +33376,6 @@
         "61i32cho6di62b9m60o6ab9k65j6cbb26ko38b9n6ss64d1n75j36cb36s": {
           "summary": "Tátové s detmi na chate",
           "start": "2027-01-29T01:00:00+01:00",
-          "calendar": "Společný kalendář"
-        },
-        "hqq61v8evsqiphfab4h3dm81rb_20261210T143000Z": {
-          "summary": "Plavání",
-          "start": "2026-12-10T15:30:00+01:00",
           "calendar": "Společný kalendář"
         },
         "hqq61v8evsqiphfab4h3dm81rb_20270107T143000Z": {
