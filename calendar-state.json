@@ -496,7 +496,7 @@
       }
     },
     "sk.czech#holiday@group.v.calendar.google.com": {
-      "syncToken": "CN_ozt7MyZYDEN_ozt7MyZYDGAEgld_w8QMold_w8QM=",
+      "syncToken": "CN_ozt7MyZYDEN_ozt7MyZYDGAEgp4OD8wMop4OD8wM=",
       "eventCache": {
         "20270326_mqvdlrres8c3co6vgvksce8kqs": {
           "summary": "Good Friday",
@@ -29738,11 +29738,6 @@
           "start": "2040-08-28T16:00:00+02:00",
           "calendar": "Společný kalendář"
         },
-        "chijapj2c8p6cb9j60p64b9k6so32b9o74q3cbb364p30dpn64q3id9o60": {
-          "summary": "Přezkoušení Opava- Fili a František",
-          "start": "2026-12-12",
-          "calendar": "Společný kalendář"
-        },
         "ckrjgc9lc4sj6bb469h36b9kcgp66b9ocorjcbb671ijad9kcksj2pb26c": {
           "summary": "Alhambra stk do mesiaca",
           "start": "2027-03-22T07:30:00+01:00",
@@ -40611,7 +40606,7 @@
       }
     },
     "dushi.mokry@gmail.com": {
-      "syncToken": "CM-Vycy00pgDEM-Vycy00pgDGAUg5f_l7wMo5f_l7wM=",
+      "syncToken": "CK-_lIqI3pgDEK-_lIqI3pgDGAUg5f_l7wMo5f_l7wM=",
       "eventCache": {
         "ccp62p3360oj6b9i6cp62b9kchh6cbb274ojeb9p75im6dhpc8pmacb164_20270629": {
           "summary": "Narozeniny: Tatko Narodeniny",
@@ -41220,5 +41215,5 @@
       "eventCache": {}
     }
   },
-  "lastAgendaDate": "2026-12-18"
+  "lastAgendaDate": "2026-12-19"
 }
