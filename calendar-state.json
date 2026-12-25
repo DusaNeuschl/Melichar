@@ -623,11 +623,6 @@
           "start": "2029-11-17",
           "calendar": "České sviatky"
         },
-        "20261224_6bslkfgtrn7gfp280ttndk1abs": {
-          "summary": "Christmas Eve",
-          "start": "2026-12-24",
-          "calendar": "České sviatky"
-        },
         "20261225_ovabt96ju9jj8talkhqkap2k10": {
           "summary": "Christmas Day",
           "start": "2026-12-25",
@@ -991,7 +986,7 @@
       }
     },
     "t1pfoa71hiqj9641omh8eolubc@group.calendar.google.com": {
-      "syncToken": "CN_zk6a97JgDEN_zk6a97JgDGAUgkOKp0QMokOKp0QM=",
+      "syncToken": "CP-l64rq7JgDEP-l64rq7JgDGAUgkOKp0QMokOKp0QM=",
       "eventCache": {
         "c4q34d9p6csj2b9g6cs3eb9kcorj2b9p6di62b9n70q38ohh70oj4c1h70_20270609": {
           "summary": "Prababka narodeniny",
@@ -41170,5 +41165,5 @@
       "eventCache": {}
     }
   },
-  "lastAgendaDate": "2026-12-24"
+  "lastAgendaDate": "2026-12-25"
 }
