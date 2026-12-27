@@ -733,11 +733,6 @@
           "start": "2029-12-24",
           "calendar": "České sviatky"
         },
-        "20261226_h39ic63dstrnvs3o5q9t1dakl4": {
-          "summary": "St. Stephen's Day",
-          "start": "2026-12-26",
-          "calendar": "České sviatky"
-        },
         "20270101_72627o3oc0odtiiu0l5pktorlo": {
           "summary": "New Year's Day",
           "start": "2027-01-01",
@@ -37545,5 +37540,5 @@
       "eventCache": {}
     }
   },
-  "lastAgendaDate": "2026-12-26"
+  "lastAgendaDate": "2026-12-27"
 }
