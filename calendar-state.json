@@ -358,11 +358,6 @@
           "start": "2031-12-24",
           "calendar": "České státní svátky"
         },
-        "20261224_v453bbnd8j240qdtadgcsbf5i4": {
-          "summary": "Štědrý den",
-          "start": "2026-12-24",
-          "calendar": "České státní svátky"
-        },
         "20261226_o4o12mh10anvn9u637qu4p3628": {
           "summary": "2. svátek vánoční",
           "start": "2026-12-26",
@@ -37520,5 +37515,5 @@
       "eventCache": {}
     }
   },
-  "lastAgendaDate": "2026-12-30"
+  "lastAgendaDate": "2026-12-31"
 }
