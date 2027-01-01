@@ -128,11 +128,6 @@
           "start": "2031-06-15",
           "calendar": "České státní svátky"
         },
-        "20261225_4labbs9481odi7a7psuglpdkek": {
-          "summary": "1. svátek vánoční",
-          "start": "2026-12-25",
-          "calendar": "České státní svátky"
-        },
         "20270508_k3dtv58qi07hukodnd13vck56g": {
           "summary": "Den osvobození",
           "start": "2027-05-08",
@@ -37515,5 +37510,5 @@
       "eventCache": {}
     }
   },
-  "lastAgendaDate": "2026-12-31"
+  "lastAgendaDate": "2027-01-01"
 }
